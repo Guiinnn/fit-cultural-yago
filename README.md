@@ -1,1 +1,0 @@
-# fit-cultural-yago
